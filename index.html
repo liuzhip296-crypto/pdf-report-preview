@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>检测报告预览</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f5f7fa;
+      color: #192638;
+      font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif;
+    }
+    main { max-width: 44rem; margin: 3rem auto; padding: 0 1.25rem; }
+    h1 { margin: 0 0 1.5rem; font-size: 2rem; line-height: 1.2; }
+    section {
+      margin-bottom: 1rem;
+      padding: 1.25rem;
+      border: 1px solid #dce4ed;
+      border-radius: .75rem;
+      background: #fff;
+    }
+    h2 { margin: 0 0 .75rem; font-size: 1.125rem; overflow-wrap: anywhere; }
+    .actions { display: flex; flex-wrap: wrap; gap: .5rem .75rem; }
+    a {
+      display: inline-block;
+      box-sizing: border-box;
+      min-height: 44px;
+      padding: .55rem .85rem;
+      border: 1px solid #315783;
+      border-radius: .35rem;
+      color: #24476e;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    a:focus { outline: 3px solid #ae6508; outline-offset: 3px; }
+    .preview { color: #fff; background: #24476e; }
+    @media (max-width: 480px) { main { margin-top: 1.75rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>检测报告预览</h1>
+    <section aria-labelledby="solid-waste-title">
+      <h2 id="solid-waste-title">固废检测报告_01.pdf</h2>
+      <div class="actions">
+        <a class="preview" href="pdf1/web/viewer.html?file=solid-waste-report.pdf" aria-label="在线预览固废检测报告">在线预览</a>
+        <a href="pdf1/web/solid-waste-report.pdf" type="application/pdf" aria-label="打开固废检测报告 PDF 原件">打开 PDF 原件</a>
+      </div>
+    </section>
+    <section aria-labelledby="uhpc-title">
+      <h2 id="uhpc-title">UHPC_01(1)(1).pdf</h2>
+      <div class="actions">
+        <a class="preview" href="pdf1/web/viewer.html?file=uhpc-report.pdf" aria-label="在线预览 UHPC 报告">在线预览</a>
+        <a href="pdf1/web/uhpc-report.pdf" type="application/pdf" aria-label="打开 UHPC 报告 PDF 原件">打开 PDF 原件</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
